@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="form-container">
+        <form id = "feedback-form">
+            <label for="name">Name:</label>
+            <input type="text" name="name"id="name" required>
+            <p id="name-tip"></p>
+<br>
+            <label for="email">Email: </label>
+            <input type="email"email="email"id="email" required>
+            <p id="email-tip"></p>
+<br>
+             <label for="comments">Comments: </label>
+             <textarea id = "comments"></textarea>
+            <p id="char-count"> Characters: 0</p>
+
+            <button type="submit" id="submit-btn">Submit</button>
+
+        </form>
+       
+
+    </div>
+
+    <h2>Feedback Submitted</h2>
+    <div id="feedback-display">
+    </div>
+
+   <script src="cp_1.js"></script>
+
+</body>
+</html>
